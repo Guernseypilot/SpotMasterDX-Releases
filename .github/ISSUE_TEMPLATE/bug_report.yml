@@ -1,15 +1,15 @@
 name: Report a problem
-description: Something in SpotMaster is not working as it should
+description: Something in SpotMasterDX is not working as it should
 labels: [bug]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping to improve SpotMaster. **Reports are public**, so please leave out passwords and anything private.
+        Thanks for helping to improve SpotMasterDX. **Reports are public**, so please leave out passwords and anything private.
   - type: input
     id: version
     attributes:
-      label: SpotMaster version
+      label: SpotMasterDX version
       description: Filled in for you by Report a problem. Otherwise, see Settings > About.
     validations:
       required: true

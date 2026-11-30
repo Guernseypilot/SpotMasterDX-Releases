@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="images/icon.png" width="140" alt="SpotMaster icon">
+<img src="images/icon.png" width="140" alt="SpotMasterDX icon">
 
-# SpotMaster
+# SpotMasterDX
 
 **Watch the bands. Catch the DX.**
 
 A free Windows DX cluster client for amateur radio, by Q-Sky Solutions
 
-<a href="https://github.com/Guernseypilot/SpotMaster-Releases/releases/latest"><img src="images/download.png" width="290" alt="Download for Windows"></a>
+<a href="https://github.com/Guernseypilot/SpotMasterDX-Releases/releases/latest"><img src="images/download.png" width="290" alt="Download for Windows"></a>
 
 64-bit Windows 10 or 11 · Everything needed is included
 
@@ -18,7 +18,7 @@ A free Windows DX cluster client for amateur radio, by Q-Sky Solutions
 
 ![The Spots tab, with watched stations in color, highlight words in orange and the watch panel below](images/spots.png)
 
-SpotMaster connects to a DX cluster and picks out the stations you are looking for. Tell it which calls, countries or words
+SpotMasterDX connects to a DX cluster and picks out the stations you are looking for. Tell it which calls, countries or words
 matter to you, and it colors them, counts them and alerts you when they appear.
 
 ## Features
@@ -40,7 +40,7 @@ matter to you, and it colors them, counts them and alerts you when they appear.
 
 ## Screenshots
 
-*All callsigns and operations shown are invented, from SpotMaster's demo mode.*
+*All callsigns and operations shown are invented, from SpotMasterDX's demo mode.*
 
 ### Dark theme
 
@@ -66,15 +66,15 @@ See everything the cluster sends, with your highlight words picked out.
 
 ## Install
 
-1. Open the [latest release](https://github.com/Guernseypilot/SpotMaster-Releases/releases/latest) and download
+1. Open the [latest release](https://github.com/Guernseypilot/SpotMasterDX-Releases/releases/latest) and download
    `SpotMaster-x.y.z-Setup.exe`.
 2. Run it and accept the license agreement. It installs for you only, so no administrator rights are needed.
 
 Windows may warn that the publisher is unknown, because the installer is not yet code-signed. To check your download, compare
 it with `SHA256SUMS.txt` on the release page. A zip that needs no installation is there too.
 
-**Updates:** SpotMaster looks for a new version once a day, and always asks before installing one. Each release carries a signed
-`update.json`, which SpotMaster verifies first. The check sends nothing about you, and you can turn it off.
+**Updates:** SpotMasterDX looks for a new version once a day, and always asks before installing one. Each release carries a signed
+`update.json`, which SpotMasterDX verifies first. The check sends nothing about you, and you can turn it off.
 
 ## Getting started
 
@@ -87,13 +87,13 @@ To look around first, use **Settings > Start demo**. The full user guide, `USER-
 
 ## Help
 
-[Report a problem](https://github.com/Guernseypilot/SpotMaster-Releases/issues/new?template=bug_report.yml), or use **Report a
+[Report a problem](https://github.com/Guernseypilot/SpotMasterDX-Releases/issues/new?template=bug_report.yml), or use **Report a
 problem** in the About window (from version 1.3.0). You need a GitHub account, and reports are public.
 
 ## Credits and license
 
 Country data is by AD1C ([country-files.com](https://www.country-files.com)), the calendar is NG3K's
-[Announced DX Operations](https://www.ng3k.com), and headlines are from [DX-World](https://www.dx-world.net). SpotMaster reads
+[Announced DX Operations](https://www.ng3k.com), and headlines are from [DX-World](https://www.dx-world.net). SpotMasterDX reads
 them directly from those sites; none of it is included in the download.
 
 Copyright © 2026 Q-Sky Solutions. All rights reserved. Free to use and share unmodified under the
