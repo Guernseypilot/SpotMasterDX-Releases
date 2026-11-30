@@ -68,7 +68,7 @@ See everything the cluster sends, with your highlight words picked out.
 
 1. Open the [latest release](https://github.com/Guernseypilot/SpotMasterDX-Releases/releases/latest) and download
    `SpotMaster-x.y.z-Setup.exe`.
-2. Run it and accept the license agreement. It installs for you only, so no administrator rights are needed.
+2. Run it and accept the licence agreement. It installs for you only, so no administrator rights are needed.
 
 Windows may warn that the publisher is unknown, because the installer is not yet code-signed. To check your download, compare
 it with `SHA256SUMS.txt` on the release page. A zip that needs no installation is there too.
@@ -90,11 +90,11 @@ To look around first, use **Settings > Start demo**. The full user guide, `USER-
 [Report a problem](https://github.com/Guernseypilot/SpotMasterDX-Releases/issues/new?template=bug_report.yml), or use **Report a
 problem** in the About window (from version 1.3.0). You need a GitHub account, and reports are public.
 
-## Credits and license
+## Credits and licence
 
 Country data is by AD1C ([country-files.com](https://www.country-files.com)), the calendar is NG3K's
 [Announced DX Operations](https://www.ng3k.com), and headlines are from [DX-World](https://www.dx-world.net). SpotMasterDX reads
 them directly from those sites; none of it is included in the download.
 
 Copyright © 2026 Q-Sky Solutions. All rights reserved. Free to use and share unmodified under the
-[license agreement](LICENSE). The bundled .NET runtime is under its own license from Microsoft.
+[licence agreement](LICENSE). The bundled .NET runtime is under its own licence from Microsoft.
