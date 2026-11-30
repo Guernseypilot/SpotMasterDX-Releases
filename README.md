@@ -12,7 +12,7 @@ A free Windows DX cluster client for amateur radio, by Q-Sky Solutions
 
 64-bit Windows 10 or 11 · Everything needed is included
 
-[Features](#features) · [Screenshots](#screenshots) · [Install](#install) · [Getting started](#getting-started) · [Help](#help)
+[Website](https://spotmasterdx.com) · [Features](#features) · [Screenshots](#screenshots) · [Install](#install) · [Getting started](#getting-started) · [Help](#help)
 
 </div>
 
