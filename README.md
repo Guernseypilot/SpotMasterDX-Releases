@@ -16,17 +16,17 @@ A free Windows DX cluster client for amateur radio, by Q-Sky Solutions
 
 </div>
 
-![The Spots tab, with watched stations in color, highlight words in orange and the watch panel below](images/spots.png)
+![The Spots tab, with watched stations in colour, highlight words in orange and the watch panel below](images/spots.png)
 
 SpotMasterDX connects to a DX cluster and picks out the stations you are looking for. Tell it which calls, countries or words
-matter to you, and it colors them, counts them and alerts you when they appear.
+matter to you, and it colours them, counts them and alerts you when they appear.
 
 ## Features
 
 - **Live spots** with country, band, mode, distance and heading worked out for you. Filter by band, mode, spotter's continent
   or distance, or search any text.
 - **Watch panel.** Pin calls and countries below the spots, see at a glance which are active, and click one to list its spots.
-- **Managed watchlist** for calls, countries, continents, zones or comment text, with start and end dates, bands, modes, colors
+- **Managed watchlist** for calls, countries, continents, zones or comment text, with start and end dates, bands, modes, colours
   and a status. Clear out expired entries in one click.
 - **Alerts** with a pop-up and sound, and a repeat delay so the same spot doesn't keep interrupting you.
 - **Highlight words.** List any words or phrases, such as `F/H, IOTA, up 5`. Matches turn orange and give a ping.
