@@ -26,7 +26,7 @@ matter to you, and it colours them, counts them and alerts you when they appear.
 - **Live spots** with country, band, mode, distance and heading worked out for you. Filter by band, mode, spotter's continent
   or distance, or search any text.
 - **Watch panel.** Pin calls and countries below the spots, see at a glance which are active, and click one to list its spots.
-- **LoTW users.** Calls that have uploaded to Logbook of The World in the last 36 months are shown in blue, once you download ARRL's list.
+- **LoTW users.** Calls that have uploaded to Logbook of The World in the last 36 months are shown in blue.
 - **Managed watchlist** for calls, countries, continents, zones or comment text, with start and end dates, bands, modes, colours
   and a status. Clear out expired entries in one click.
 - **Alerts** with a pop-up and sound, and a repeat delay so the same spot doesn't keep interrupting you.
@@ -81,10 +81,10 @@ that needs no installation is there too.
 
 ## Getting started
 
-1. In **Settings**, enter your callsign and, if you want distances and headings, your locator. Click **Save settings**.
-2. Click **Download latest** beside *Country data*.
-3. Choose a cluster at the top left and click **Connect**. The light turns green when you are connected.
-4. Type a call, prefix or country into **Search** and press Enter to start watching it.
+1. In **Settings**, enter your callsign and, if you want distances and headings, your locator. Click **Save settings**. Country
+   data and the LoTW users list download by themselves the first time.
+2. Choose a cluster at the top left and click **Connect**. The light turns green when you are connected.
+3. Type a call, prefix or country into **Search** and press Enter to start watching it.
 
 To look around first, use **Settings > Start demo**. The full user guide, `USER-GUIDE.md`, is installed with the program.
 
