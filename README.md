@@ -94,9 +94,8 @@ problem** in the About window (from version 1.3.0). You need a GitHub account, a
 
 ## Credits and licence
 
-Country data is by AD1C ([country-files.com](https://www.country-files.com)), the calendar is NG3K's
-[Announced DX Operations](https://www.ng3k.com), and headlines are from [DX-World](https://www.dx-world.net). SpotMasterDX reads
-them directly from those sites; none of it is included in the download.
+The calendar is NG3K's [Announced DX Operations](https://www.ng3k.com), and headlines are from
+[DX-World](https://www.dx-world.net). SpotMasterDX reads them directly from those sites; none of it is included in the download.
 
 Copyright © 2026 Q-Sky Solutions. All rights reserved. Free to use and share unmodified under the
 [licence agreement](LICENSE). The bundled .NET runtime is under its own licence from Microsoft.
