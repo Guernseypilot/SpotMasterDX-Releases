@@ -70,7 +70,7 @@ See everything the cluster sends, with your highlight words picked out.
    `SpotMaster-x.y.z-Setup.exe`.
 2. Run it and accept the licence agreement. It installs for you only, so no administrator rights are needed.
 
-**Windows may show "Windows protected your PC"**, because the installer isn't code-signed. Download it only from our
+**Windows may show "Windows protected your PC"**, because SpotMasterDX isn't code-signed. This applies to the zip too. Download it only from our
 [official GitHub page](https://github.com/Guernseypilot/SpotMasterDX-Releases/releases/latest). If you're happy to continue,
 choose **More info**, then **Run anyway**. To check the file first, compare it with `SHA256SUMS.txt` on the release page. A zip
 that needs no installation is there too.
