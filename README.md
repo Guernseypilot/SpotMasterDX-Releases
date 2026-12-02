@@ -35,6 +35,8 @@ matter to you, and it colours them, counts them and alerts you when they appear.
   changed each day.
 - **DX news** headlines from DX-World, with callsigns ready to watch.
 - **Send spots** from the main window, and use the full cluster terminal.
+- **Server config.** See and change the settings a cluster keeps for your callsign, such as your name, locator, which messages it
+  sends and which skimmer spots you get. Works with DXSpider, CC Cluster and AR-Cluster, and shows the commands before sending them.
 - **Light and dark themes**, a sound switch, and newest spots at the top or the bottom.
 - **Servers included.** New installs start with a list of DX clusters around the world, and you can add your own.
 - **Demo mode.** A five-minute looping tour for club evenings and shop displays.
