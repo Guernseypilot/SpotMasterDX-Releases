@@ -67,6 +67,12 @@ See everything the cluster sends, with your highlight words picked out.
 
 ![The Terminal tab, with lines containing highlight words in orange](images/terminal.png)
 
+### Server config
+
+See the settings your cluster keeps for your callsign, and change them. The exact commands are shown before anything is sent.
+
+![The Server config tab, showing example settings from a CC Cluster node with the cluster's reply on the right](images/server.png)
+
 ## Install
 
 1. Open the [latest release](https://github.com/Guernseypilot/SpotMasterDX-Releases/releases/latest) and download
