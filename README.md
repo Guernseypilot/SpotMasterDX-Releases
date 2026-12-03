@@ -79,9 +79,10 @@ See the settings your cluster keeps for your callsign, and change them. The exac
    `SpotMaster-x.y.z-Setup.exe`.
 2. Run it and accept the licence agreement. It installs for you only, so no administrator rights are needed.
 
-**Windows may show "Windows protected your PC"**, because SpotMasterDX isn't code-signed. This applies to the zip too. Download it only from our
+**SpotMasterDX is code-signed by Jason Smith, its publisher.** Windows may still show "Windows protected your PC" for a new release,
+because few people have downloaded it yet. This applies to the zip too. Download it only from our
 [official GitHub page](https://github.com/Guernseypilot/SpotMasterDX-Releases/releases/latest). If you're happy to continue,
-choose **More info**, then **Run anyway**. To check the file first, compare it with `SHA256SUMS.txt` on the release page. A zip
+choose **More info**, check that the publisher is Jason Smith, then choose **Run anyway**. To check the file first, compare it with `SHA256SUMS.txt` on the release page. A zip
 that needs no installation is there too.
 
 **Updates:** SpotMasterDX looks for a new version once a day, and always asks before installing one. Each release carries a signed
