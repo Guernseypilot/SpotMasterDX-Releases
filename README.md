@@ -10,7 +10,7 @@ A free Windows DX cluster client for amateur radio, by Q-Sky Solutions
 
 <a href="https://github.com/Guernseypilot/SpotMasterDX-Releases/releases/latest"><img src="images/download.png" width="290" alt="Download for Windows"></a>
 
-64-bit Windows 10 or 11 · Everything needed is included
+64-bit Windows 10 or 11 · Everything needed is included · 12 languages
 
 [Website](https://spotmasterdx.com) · [Features](#features) · [Screenshots](#screenshots) · [Install](#install) · [Getting started](#getting-started) · [Help](#help)
 
@@ -38,6 +38,8 @@ matter to you, and it colours them, counts them and alerts you when they appear.
 - **Server config.** See and change the settings a cluster keeps for your callsign, such as your name, locator, which messages it
   sends and which skimmer spots you get. Works with DXSpider, CC Cluster and AR-Cluster, and shows the commands before sending them.
 - **Light and dark themes**, a sound switch, and newest spots at the top or the bottom.
+- **12 languages.** English, Dansk, Deutsch, Français, Italiano, Nederlands, Norsk, Polski, Suomi, Svenska, 日本語 and 中文（简体）.
+  It follows your Windows language, or choose one in Settings > Language. Cluster traffic stays as the cluster sends it.
 - **Servers included.** New installs start with a list of DX clusters around the world, and you can add your own.
 - **Demo mode.** A five-minute looping tour for club evenings and shop displays.
 
