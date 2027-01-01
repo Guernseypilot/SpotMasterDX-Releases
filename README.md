@@ -10,7 +10,7 @@ A free Windows DX cluster client for amateur radio, by Q-Sky Solutions
 
 <a href="https://github.com/Guernseypilot/SpotMasterDX-Releases/releases/latest"><img src="images/download.png" width="290" alt="Download for Windows"></a>
 
-64-bit Windows 10 or 11 · Everything needed is included · 12 languages (beta)
+64-bit Windows 10 or 11 · **New: [Linux preview](#linux-preview)** · Everything needed is included · 12 languages (beta)
 
 [Website](https://spotmasterdx.com) · [Features](#features) · [Screenshots](#screenshots) · [Install](#install) · [Getting started](#getting-started) · [Help](#help)
 
@@ -91,6 +91,21 @@ that needs no installation is there too.
 
 **Updates:** SpotMasterDX looks for a new version once a day, and always asks before installing one. Each release carries a signed
 `update.json`, which SpotMasterDX verifies first. The check sends nothing about you, and you can turn it off.
+
+## Linux (preview)
+
+SpotMasterDX also runs on Linux, with every feature of the Windows version. It is a **preview**: please tell us how it goes,
+good or bad, at info@spotmasterdx.com or with **Report a problem** in About.
+
+1. From the [latest release](https://github.com/Guernseypilot/SpotMasterDX-Releases/releases/latest), download
+   `SpotMasterDX-x.y.z-linux-x64.AppImage` for 64-bit PCs and laptops, or `SpotMasterDX-x.y.z-linux-arm64.AppImage` for a
+   Raspberry Pi 4 or 5 running a 64-bit system.
+2. Make it executable: right-click > Properties > allow running as a program, or `chmod +x SpotMasterDX-*.AppImage`.
+3. Run it. The window title says *SpotMasterDX (preview)*.
+
+A few systems need FUSE for AppImages (`sudo apt install fuse3`), or start it with `--appimage-extract-and-run`. Checksums are in
+`SHA256SUMS-linux.txt`. Settings are kept in `~/.config/SpotMasterDX`, and it updates itself from signed `update-linux-*.json`
+files. More in the [user guide](https://spotmasterdx.com/guide.html#linux-preview).
 
 ## Getting started
 
